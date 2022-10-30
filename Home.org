@@ -3,7 +3,7 @@ Welcome to the ai--stable-diffusion-webui wiki!
 
 #+BEGIN_QUOTE
 *需要安装python3.8以上 、 python3-pip 、 python3-venv 、git*
-可能需要将python改成python3*
+*可能需要将python改成python3*
 #+END_QUOTE
 
 * 下面是用Linux的终端*
