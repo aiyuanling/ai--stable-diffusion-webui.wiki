@@ -1,5 +1,5 @@
 Welcome to the ai--stable-diffusion-webui wiki!
-前情提要
+//前情提要
 需要安装python3.8以上 、 python3-pip 、 python3-venv 、git
 可能需要将python改成python3
 下面是用Linux的终端 
