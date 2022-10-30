@@ -30,7 +30,7 @@ source venv/bin/activate
 # It's possible that you don't need "--precision full", dropping "--no-half" however crashes my drivers
  python launch.py --precision full --no-half #或将python改成python3
 ```
-下面是windows的命令提示符(管理员)
+* 下面是windows的命令提示符(管理员)
 下面是第一次安装并进入
 ```bash
 git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui
