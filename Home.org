@@ -6,7 +6,7 @@ Welcome to the ai--stable-diffusion-webui wiki!
 *可能需要将python改成python3*
 #+END_QUOTE
 
-* 下面是用Linux的终端*
+* 下面是用Linux的终端
 *下面是第一次安装并进入*
 ```bash
 sudo su
