@@ -1,13 +1,48 @@
 Welcome to the ai--stable-diffusion-webui wiki!
-
-
+前情提要
+需要安装python3.8以上 、 python3-pip 、 python3-venv 、git
+可能需要将python改成python3
+下面是用Linux的终端 
+下面是第一次安装并进入
 ```bash
+sudo su
+#输入您的密码
 git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui
 cd stable-diffusion-webui
 python -m venv venv
 source venv/bin/activate
-python -m pip install --upgrade pip wheel
+python -m pip install --upgrade pip wheel 
 
 # It's possible that you don't need "--precision full", dropping "--no-half" however crashes my drivers
 TORCH_COMMAND='pip install torch torchvision --extra-index-url https://download.pytorch.org/whl/rocm5.1.1' python launch.py --precision full --no-half
+```
+下面是一般进入的
+```bash
+sudo su
+#输入您的密码
+cd stable-diffusion-webui
+# Optional: "git pull" to update the repository
+source venv/bin/activate
+# It's possible that you don't need "--precision full", dropping "--no-half" however crashes my drivers
+ python launch.py --precision full --no-half #或将python改成python3
+```
+下面是windows的命令提示符(管理员)
+下面是第一次安装并进入
+```bash
+git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui
+cd stable-diffusion-webui
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip wheel #或将python改成python3
+
+# It's possible that you don't need "--precision full", dropping "--no-half" however crashes my drivers
+TORCH_COMMAND='pip install torch torchvision --extra-index-url https://download.pytorch.org/whl/rocm5.1.1' python launch.py --precision full --no-half
+```
+下面是一般进入的
+```bash
+cd stable-diffusion-webui
+# Optional: "git pull" to update the repository
+.\venv\Scripts\Activate.ps1
+# It's possible that you don't need "--precision full", dropping "--no-half" however crashes my drivers
+ python launch.py --precision full --no-half 
 ```
